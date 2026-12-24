@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Prof. Lidia Casalini">
+<title>Spanish for Job Interviews · Unit 1</title>
+<style>
+:root{--ink:#243247;--muted:#617086;--blue:#315b86;--sky:#eaf2f8;--cream:#fbf7ef;--gold:#e9b85b;--green:#e9f4ed;--line:#dce4eb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(125deg,#203b59,#47779a);color:white;padding:42px 22px 36px}
+.hero{max-width:1050px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:700;opacity:.85}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;margin:12px 0}.subtitle{font-size:1.12rem;max-width:720px;opacity:.94}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #ffffff66;border-radius:30px;padding:6px 12px;font-size:.86rem}
+main{max-width:1050px;margin:26px auto;padding:0 18px 60px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;margin:18px 0;box-shadow:0 5px 20px #2432470a}
+h2{font-size:1.55rem;margin:0 0 8px;color:#244867}h3{font-size:1.1rem;margin:0 0 8px}.lead{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
+.tile{background:var(--cream);border:1px solid #eee4d4;border-radius:14px;padding:15px}
+.emoji{font-size:1.8rem}.es{font-weight:750;font-size:1.08rem}.en{color:var(--muted);font-size:.92rem}
+button{border:0;background:var(--blue);color:white;border-radius:10px;padding:10px 14px;font-weight:650;cursor:pointer;margin:5px 4px 3px 0}
+button.secondary{background:#e8eef4;color:#294968}button.gold{background:#986a1f}button:focus,input:focus,textarea:focus{outline:3px solid #e9b85b88;outline-offset:2px}
+.small{font-size:.88rem;color:var(--muted)}.callout{background:var(--sky);border-left:4px solid var(--blue);padding:13px 16px;border-radius:9px;margin:14px 0}
+.phrase{padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin:8px 0;display:flex;gap:10px;align-items:center;justify-content:space-between}.phrase strong{display:block}.phrase .translation{color:var(--muted);font-size:.9rem}
+input,textarea,select{font:inherit;border:1px solid #cbd5df;border-radius:9px;padding:10px;width:100%;background:white;color:var(--ink)}
+label{display:block;font-weight:650;margin:12px 0 5px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.question{padding:14px;background:#f7f9fb;border-radius:12px;margin:10px 0}.feedback{font-weight:650;margin-top:8px}.good{color:#267044}.bad{color:#a34c36}
+.progress{height:9px;background:#e6ebef;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:#4d8b70;transition:width .2s}
+footer{text-align:center;color:var(--muted);padding:20px}
+@media(max-width:650px){.two{grid-template-columns:1fr}.card{padding:17px}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<div class="eyebrow">Spanish for Job Interviews · Unit 1 · A2</div>
+<h1>Let’s get talking!</h1>
+<p><strong>Creado por Prof. Lidia Casalini</strong></p>
+<p class="subtitle">De la conversación cotidiana a la presentación profesional. Practica cómo hablar de ti, tus actividades y tus intereses en español.</p>
+<div class="pills"><span class="pill">Nivel A2</span><span class="pill">Apoyo en inglés</span><span class="pill">Audio · español dominicano / caribeño si está disponible</span><span class="pill">75–90 minutos</span></div>
+</div></header>
+<main>
+<section class="card">
+<h2>Hoy vas a poder…</h2>
+<div class="grid">
+<div class="tile"><div class="emoji">👋</div><b>Presentarte</b><div class="en">Introduce yourself</div></div>
+<div class="tile"><div class="emoji">💼</div><b>Describir lo que haces</b><div class="en">Describe what you do</div></div>
+<div class="tile"><div class="emoji">💬</div><b>Hacer preguntas y repreguntar</b><div class="en">Ask questions and keep talking</div></div>
+<div class="tile"><div class="emoji">🎯</div><b>Hablar de tus intereses</b><div class="en">Talk about your interests</div></div>
+</div>
+<div class="callout"><b>Tip:</b> No necesitas hablar perfectamente. El objetivo es comunicar tus ideas, pedir aclaraciones y mantener la conversación. <span class="en">You do not need perfect Spanish: focus on communicating and keeping the conversation going.</span></div>
+</section>
+
+<section class="card">
+<h2>1 · Warm-up: activa tu español</h2>
+<p class="lead">Responde oralmente. No escribas primero: prueba hablar durante 20–30 segundos.</p>
+<div class="grid">
+<div class="tile"><b>¿Cómo te llamas?</b><div class="en">What’s your name?</div><button onclick="speak('¿Cómo te llamas?')">🔊 Escuchar</button></div>
+<div class="tile"><b>¿De dónde eres?</b><div class="en">Where are you from?</div><button onclick="speak('¿De dónde eres?')">🔊 Escuchar</button></div>
+<div class="tile"><b>¿A qué te dedicas?</b><div class="en">What do you do?</div><button onclick="speak('¿A qué te dedicas?')">🔊 Escuchar</button></div>
+<div class="tile"><b>¿Qué te gusta hacer?</b><div class="en">What do you like to do?</div><button onclick="speak('¿Qué te gusta hacer?')">🔊 Escuchar</button></div>
+</div>
+<p class="small">Responde con oraciones completas. Puedes practicar con tu tutor o tutora, con un compañero o por tu cuenta.</p>
+</section>
+
+<section class="card">
+<h2>2 · Who am I? Mi presentación</h2>
+<p class="lead">Lee, escucha y después completa tu propia presentación.</p>
+<div class="callout"><b>Modelo:</b><br>Hola, me llamo Alex. Soy de Estados Unidos y vivo en Chicago. Trabajo en atención al cliente. Me gusta resolver problemas y trabajar en equipo. Actualmente estoy buscando nuevas oportunidades profesionales.</div>
+<button onclick="speak('Hola, me llamo Alex. Soy de Estados Unidos y vivo en Chicago. Trabajo en atención al cliente. Me gusta resolver problemas y trabajar en equipo. Actualmente estoy buscando nuevas oportunidades profesionales.')">🔊 Escuchar el modelo</button>
+<div class="two">
+<div><label for="name">Me llamo… <span class="en">My name is…</span></label><input id="name" placeholder="Tu nombre"></div>
+<div><label for="origin">Soy de… <span class="en">I am from…</span></label><input id="origin" placeholder="Tu país o ciudad"></div>
+<div><label for="live">Vivo en… <span class="en">I live in…</span></label><input id="live" placeholder="Tu ciudad"></div>
+<div><label for="work">Trabajo en / como… <span class="en">I work in / as…</span></label><input id="work" placeholder="Sector o profesión"></div>
+</div>
+<label for="interest">Me interesa… / Me gusta… <span class="en">I am interested in… / I like…</span></label><input id="interest" placeholder="Una actividad o área profesional">
+<button onclick="buildIntro()">✨ Construir mi presentación</button>
+<div id="intro" class="callout" aria-live="polite">Tu presentación aparecerá aquí.</div>
+<button class="secondary" onclick="speak(document.getElementById('intro').innerText)">🔊 Escuchar mi presentación</button>
+</section>
+
+<section class="card">
+<h2>3 · What do I do? Hablar de actividades</h2>
+<p class="lead">Aprende expresiones completas. Toca el audio y relaciona cada expresión con su significado.</p>
+<div class="grid">
+<div class="tile"><div class="emoji">📅</div><div class="es">Me ocupo de organizar reuniones.</div><div class="en">I take care of organizing meetings.</div><button onclick="speak('Me ocupo de organizar reuniones.')">🔊</button></div>
+<div class="tile"><div class="emoji">🤝</div><div class="es">Trabajo con diferentes equipos.</div><div class="en">I work with different teams.</div><button onclick="speak('Trabajo con diferentes equipos.')">🔊</button></div>
+<div class="tile"><div class="emoji">🧩</div><div class="es">Resuelvo problemas.</div><div class="en">I solve problems.</div><button onclick="speak('Resuelvo problemas.')">🔊</button></div>
+<div class="tile"><div class="emoji">📊</div><div class="es">Preparo informes.</div><div class="en">I prepare reports.</div><button onclick="speak('Preparo informes.')">🔊</button></div>
+<div class="tile"><div class="emoji">💻</div><div class="es">Uso diferentes herramientas digitales.</div><div class="en">I use different digital tools.</div><button onclick="speak('Uso diferentes herramientas digitales.')">🔊</button></div>
+<div class="tile"><div class="emoji">🎓</div><div class="es">Estoy aprendiendo nuevas habilidades.</div><div class="en">I am learning new skills.</div><button onclick="speak('Estoy aprendiendo nuevas habilidades.')">🔊</button></div>
+</div>
+<div class="callout"><b>Atención · A2 grammar tip</b><br><b>Trabajo</b> = I work (habitual).<br><b>Estoy trabajando</b> = I am working (right now / temporary).<br><span class="en">Spanish often uses the simple present for regular work activities.</span></div>
+</section>
+
+<section class="card">
+<h2>4 · Keep the conversation going!</h2>
+<p class="lead">Una buena conversación no consiste solamente en responder: también hacemos preguntas y mostramos interés.</p>
+<div class="grid">
+<div class="tile"><b>¿Y tú?</b><div class="en">And you?</div><button onclick="speak('¿Y tú?')">🔊</button></div>
+<div class="tile"><b>¿Desde cuándo?</b><div class="en">Since when?</div><button onclick="speak('¿Desde cuándo?')">🔊</button></div>
+<div class="tile"><b>¿Puedes contarme un poco más?</b><div class="en">Can you tell me a little more?</div><button onclick="speak('¿Puedes contarme un poco más?')">🔊</button></div>
+<div class="tile"><b>¿Qué es lo que más te gusta?</b><div class="en">What do you like most?</div><button onclick="speak('¿Qué es lo que más te gusta?')">🔊</button></div>
+<div class="tile"><b>¿Cómo es un día típico?</b><div class="en">What is a typical day like?</div><button onclick="speak('¿Cómo es un día típico?')">🔊</button></div>
+<div class="tile"><b>¿Por qué?</b><div class="en">Why?</div><button onclick="speak('¿Por qué?')">🔊</button></div>
+</div>
+<h3 style="margin-top:20px">Mini diálogo · Escucha y practica</h3>
+<div class="phrase"><div><strong>— ¿A qué te dedicas?</strong><div class="translation">What do you do?</div></div><button onclick="speak('¿A qué te dedicas?')">🔊</button></div>
+<div class="phrase"><div><strong>— Trabajo en una empresa de tecnología.</strong><div class="translation">I work at a technology company.</div></div><button onclick="speak('Trabajo en una empresa de tecnología.')">🔊</button></div>
+<div class="phrase"><div><strong>— ¡Qué interesante! ¿Qué tareas realizas?</strong><div class="translation">How interesting! What tasks do you do?</div></div><button onclick="speak('¡Qué interesante! ¿Qué tareas realizas?')">🔊</button></div>
+<div class="phrase"><div><strong>— Me ocupo de ayudar a los clientes y resolver problemas.</strong><div class="translation">I help customers and solve problems.</div></div><button onclick="speak('Me ocupo de ayudar a los clientes y resolver problemas.')">🔊</button></div>
+</section>
+
+<section class="card">
+<h2>5 · When you get stuck…</h2>
+<p class="lead">Estas frases te ayudan a continuar aunque no entiendas algo o necesites tiempo.</p>
+<div class="grid">
+<div class="tile"><b>¿Puedes repetir, por favor?</b><div class="en">Could you repeat, please?</div><button onclick="speak('¿Puedes repetir, por favor?')">🔊</button></div>
+<div class="tile"><b>Más despacio, por favor.</b><div class="en">More slowly, please.</div><button onclick="speak('Más despacio, por favor.')">🔊</button></div>
+<div class="tile"><b>Déjame pensar un momento.</b><div class="en">Let me think for a moment.</div><button onclick="speak('Déjame pensar un momento.')">🔊</button></div>
+<div class="tile"><b>Lo que quiero decir es que…</b><div class="en">What I mean is that…</div><button onclick="speak('Lo que quiero decir es que…')">🔊</button></div>
+<div class="tile"><b>No sé cómo se dice en español.</b><div class="en">I don’t know how to say it in Spanish.</div><button onclick="speak('No sé cómo se dice en español.')">🔊</button></div>
+<div class="tile"><b>¿Podrías explicarlo?</b><div class="en">Could you explain it?</div><button onclick="speak('¿Podrías explicarlo?')">🔊</button></div>
+</div>
+</section>
+
+<section class="card">
+<h2>6 · Practice check: elige la mejor opción</h2>
+<p class="lead">Lee cada situación y elige una respuesta. <span class="en">Choose the most appropriate response.</span></p>
+<div class="question"><b>1. Te preguntan: “¿A qué te dedicas?”</b><div class="en">Someone asks what you do.</div>
+<label><input type="radio" name="q1" value="a"> Soy de California.</label>
+<label><input type="radio" name="q1" value="b"> Trabajo en administración.</label>
+<label><input type="radio" name="q1" value="c"> Tengo treinta años.</label></div>
+<div class="question"><b>2. No entendiste una pregunta. ¿Qué dices?</b>
+<label><input type="radio" name="q2" value="a"> ¿Puedes repetir, por favor?</label>
+<label><input type="radio" name="q2" value="b"> Estoy de acuerdo.</label>
+<label><input type="radio" name="q2" value="c"> Me gusta trabajar.</label></div>
+<div class="question"><b>3. Quieres saber más sobre el trabajo de otra persona.</b>
+<label><input type="radio" name="q3" value="a"> ¿Desde cuándo vives aquí?</label>
+<label><input type="radio" name="q3" value="b"> ¿Qué es lo que más te gusta de tu trabajo?</label>
+<label><input type="radio" name="q3" value="c"> ¿Cuántos años tienes?</label></div>
+<button onclick="checkQuiz()">Corregir respuestas</button><div id="quizFeedback" class="feedback" aria-live="polite"></div>
+</section>
+
+<section class="card">
+<h2>7 · First interview: tu primer role-play</h2>
+<p class="lead">Tu tutor, tutora o compañero hará el papel de entrevistador. Responde con tus propias palabras. Primero puedes usar las ayudas; después, intenta responder sin leer. En la entrevista, usa <b>usted</b>.</p>
+<div class="callout"><b>Entrevistadora:</b> Buenos días. Gracias por venir. ¿Podría presentarse brevemente?<br><span class="en">Good morning. Thank you for coming. Could you briefly introduce yourself?</span></div>
+<div class="callout"><b>Entrevistadora:</b> ¿A qué se dedica actualmente?<br><span class="en">What do you do currently?</span></div>
+<div class="callout"><b>Entrevistadora:</b> ¿Qué tareas hace en su trabajo o en sus estudios?<br><span class="en">What tasks do you do at work or in your studies?</span></div>
+<div class="callout"><b>Entrevistadora:</b> ¿Qué habilidades le gustaría desarrollar?<br><span class="en">What skills would you like to develop?</span></div>
+<div class="callout"><b>Entrevistadora:</b> ¿Qué tipo de trabajo le interesa?<br><span class="en">What kind of job interests you?</span></div>
+<label for="answer">Prepara algunas ideas (no hace falta escribir respuestas completas):</label>
+<textarea id="answer" rows="5" placeholder="Mis ideas principales…"></textarea>
+<button onclick="speak('Buenos días. Gracias por venir. ¿Podría presentarse brevemente? ¿A qué se dedica actualmente? ¿Qué tareas hace en su trabajo o en sus estudios? ¿Qué habilidades le gustaría desarrollar? ¿Qué tipo de trabajo le interesa?')">🔊 Escuchar las preguntas</button>
+</section>
+
+<section class="card">
+<h2>8 · Tell your story: el método STAR</h2>
+<p class="lead">Cuenta una experiencia real de trabajo o estudio en cuatro pasos. <span class="en">Tell a real experience in four steps.</span></p>
+<div class="grid">
+<div class="tile"><b>En mi trabajo anterior, teníamos un problema.</b><div class="en">S · Situación (situation)</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+<div class="tile"><b>Yo tenía que organizar las tareas.</b><div class="en">T · Tarea (task)</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+<div class="tile"><b>Preparé un calendario para el equipo.</b><div class="en">A · Acción (action)</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+<div class="tile"><b>Como resultado, terminamos a tiempo.</b><div class="en">R · Resultado (result)</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+</div>
+<div class="callout"><b>Gramática:</b> usa <b>tenía / teníamos</b> para describir la situación y <b>preparé / terminamos</b> para acciones terminadas.</div>
+<label for="star">Escribe palabras clave para tu historia (S, T, A, R):</label>
+<textarea id="star" rows="4"></textarea>
+</section>
+
+<section class="card">
+<h2>9 · Your turn to ask: preguntas y despedida</h2>
+<p class="lead">En la entrevista, tú también preguntas. <span class="en">Ask your questions and close politely.</span></p>
+<div class="grid">
+<div class="tile"><b>¿Cuáles serían mis responsabilidades?</b><div class="en">What would my responsibilities be?</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+<div class="tile"><b>¿Cómo es el equipo de trabajo?</b><div class="en">What is the team like?</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+<div class="tile"><b>¿Cuáles son los próximos pasos?</b><div class="en">What are the next steps?</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+<div class="tile"><b>Muchas gracias por su tiempo. Quedo atento a su respuesta.</b><div class="en">Thank you for your time. I look forward to hearing from you. (Si eres mujer: «Quedo atenta».)</div><button onclick="speak(this.parentNode.querySelector('b').textContent)">🔊 Escuchar</button></div>
+</div>
+</section>
+
+<section class="card">
+<h2>10 · My progress · Mi autoevaluación</h2>
+<p class="lead">Marca lo que ya puedes hacer. <span class="en">Tick what you can do now.</span></p>
+<div id="checks">
+<label><input type="checkbox" onchange="updateProgress()"> Puedo presentarme con 4 o 5 oraciones.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo decir de dónde soy y dónde vivo.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo describir algunas actividades laborales.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo hacer al menos dos preguntas.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo pedir que repitan o hablen más despacio.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo mantener una conversación breve.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo contar una experiencia con STAR.</label>
+<label><input type="checkbox" onchange="updateProgress()"> Puedo hacer preguntas al entrevistador y despedirme.</label>
+</div>
+<div class="progress" style="margin-top:15px"><span id="bar"></span></div><p id="progressText" class="small">0 de 8 objetivos alcanzados.</p>
+</section>
+
+<section class="card">
+<h2>Para seguir practicando · Homework</h2>
+<ol>
+<li>Graba un audio de 45–60 segundos presentándote.</li>
+<li>Escúchalo y anota dos cosas que hiciste bien y una que quieras mejorar.</li>
+<li>Prepara tres preguntas que podrías hacerle a una persona sobre su trabajo.</li>
+</ol>
+<div class="callout"><b>Recuerda:</b> una buena entrevista empieza con una conversación. ¡Paso a paso! <span class="en">A good interview begins with a conversation. One step at a time!</span></div>
+</section>
+<footer>Spanish for Job Interviews · Unit 1<br><strong>Material creado por Prof. Lidia Casalini.</strong> Puede utilizarse con fines pedagógicos.</footer>
+</main>
+<script>
+if('speechSynthesis' in window)window.speechSynthesis.getVoices();
+function speak(text){
+ if(!('speechSynthesis' in window)){alert('Tu navegador no ofrece lectura en voz alta.');return;}
+ window.speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);u.lang='es-DO';u.rate=.88;
+ const voices=window.speechSynthesis.getVoices();
+ const langs=['es-do','es-pr','es-cu','es-us','es-419','es-mx','es'];
+ const code=x=>(x.lang||'').toLowerCase().replace('_','-');
+ const v=langs.map(l=>voices.find(x=>code(x)===l||(l==='es'&&code(x).startsWith('es')))).find(Boolean);
+ if(v)u.voice=v;
+ window.speechSynthesis.speak(u);
+}
+function buildIntro(){
+ const val=id=>document.getElementById(id).value.trim();
+ const parts=[];
+ if(val('name'))parts.push('Hola, me llamo '+val('name')+'.');
+ if(val('origin'))parts.push('Soy de '+val('origin')+'.');
+ if(val('live'))parts.push('Vivo en '+val('live')+'.');
+ if(val('work'))parts.push('Trabajo en '+val('work')+'.');
+ if(val('interest'))parts.push('Me interesa '+val('interest')+'.');
+ document.getElementById('intro').innerText=parts.length?parts.join(' '):'Completa al menos un campo para construir tu presentación.';
+}
+function checkQuiz(){
+ const answers={q1:'b',q2:'a',q3:'b'};let score=0;
+ for(const [q,a] of Object.entries(answers)){const selected=document.querySelector('input[name="'+q+'"]:checked');if(selected&&selected.value===a)score++;}
+ const el=document.getElementById('quizFeedback');el.className='feedback '+(score===3?'good':'bad');
+ el.textContent='Resultado: '+score+'/3. '+(score===3?'¡Excelente!':'Revisa las respuestas y vuelve a intentarlo.')+' Respuestas: 1) Trabajo en administración. 2) ¿Puedes repetir, por favor? 3) ¿Qué es lo que más te gusta de tu trabajo?';
+}
+function updateProgress(){const n=document.querySelectorAll('#checks input:checked').length;document.getElementById('bar').style.width=(n/8*100)+'%';document.getElementById('progressText').textContent=n+' de 8 objetivos alcanzados.';}
+</script>
+</body></html>
